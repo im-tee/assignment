@@ -1,0 +1,74 @@
+{% extends 'hotel/base.html' %}
+{% load static %}
+
+
+{% block content %}
+
+<!-- HERO -->
+<div class="hero" style="background-image: url('{% static "hotel/images/hero.jpg" %}');">
+    <div class="hero-overlay">
+        <h1>Where Comfort Meets Elegance</h1>
+        <p>Experience curated hospitality in every detail.</p>
+    </div>
+</div>
+
+<!-- COUNTERS -->
+<div class="counters">
+    <div class="counter">
+        <h3 data-target="5000">0</h3>
+        <p>Guests Served</p>
+    </div>
+    <div class="counter">
+        <h3 data-target="120">0</h3>
+        <p>Rooms Available</p>
+    </div>
+    <div class="counter">
+        <h3 data-target="350">0</h3>
+        <p>Events Hosted</p>
+    </div>
+</div>
+
+<!-- FEATURES GRID -->
+<div class="grid-3">
+    <div class="card">
+        <img src="{% static 'hotel/images/room1.jpg' %}" alt="Luxury Room">
+        <h3>Luxury Rooms</h3>
+        <p>Modern design blended with timeless comfort.</p>
+    </div>
+    <div class="card">
+        <img src="{% static 'hotel/images/pool.jpg' %}" alt="Infinity Pool">
+        <h3>Infinity Pool</h3>
+        <p>Relax and unwind with panoramic views.</p>
+    </div>
+    <div class="card">
+        <img src="{% static 'hotel/images/spa.jpg' %}" alt="Spa & Wellness">
+        <h3>Spa & Wellness</h3>
+        <p>Rejuvenate your body and mind.</p>
+    </div>
+</div>
+
+<!-- INTRO -->
+<div class="intro" style="margin:50px 20px;">
+    <h2>Our Promise</h2>
+    <p>At Hyatt Place, we go beyond providing rooms. We offer experiences. Each detail, from the lighting to the linens, is carefully curated to ensure a luxurious stay. Whether you’re here for business or leisure, our facilities, dining, and staff are dedicated to your comfort.</p>
+    <p>Discover our rooftop lounges, curated culinary experiences, and serene spa treatments. Every moment is designed to delight and rejuvenate.</p>
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="testimonial-slider">
+    <div class="slide active">
+        <p>"Amazing experience! Rooms were spotless and staff was fantastic."</p>
+        <h4>- Jane D.</h4>
+    </div>
+    <div class="slide">
+        <p>"Best hotel I've stayed in. Rooftop pool was breathtaking."</p>
+        <h4>- Mark T.</h4>
+    </div>
+    <div class="slide">
+        <p>"Perfect for business and leisure. Highly recommended."</p>
+        <h4>- Sarah L.</h4>
+    </div>
+</div>
+
+{% endblock %}
+

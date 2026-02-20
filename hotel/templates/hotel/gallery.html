@@ -1,0 +1,24 @@
+{% extends 'hotel/base.html' %}
+{% load static %}
+
+{% block content %}
+<h2 class="section-title">Gallery</h2>
+
+<div class="grid-3 gallery-grid">
+    <a href="{% static 'hotel/images/gallery1.jpg' %}" data-lightbox="hotel-gallery">
+        <img src="{% static 'hotel/images/gallery1.jpg' %}" alt="Hotel Gallery 1">
+    </a>
+    <a href="{% static 'hotel/images/room1.jpg' %}" data-lightbox="hotel-gallery">
+        <img src="{% static 'hotel/images/room1.jpg' %}" alt="Room">
+    </a>
+    <a href="{% static 'hotel/images/pool.jpg' %}" data-lightbox="hotel-gallery">
+        <img src="{% static 'hotel/images/pool.jpg' %}" alt="Pool">
+    </a>
+    <a href="{% static 'hotel/images/spa.jpg' %}" data-lightbox="hotel-gallery">
+        <img src="{% static 'hotel/images/spa.jpg' %}" alt="Spa">
+    </a>
+    <a href="{% static 'hotel/images/restaurant.jpg' %}" data-lightbox="hotel-gallery">
+        <img src="{% static 'hotel/images/resturant.jpg' %}" alt="Restaurant">
+    </a>
+</div>
+{% endblock %}

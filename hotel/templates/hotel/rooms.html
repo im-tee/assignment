@@ -1,0 +1,20 @@
+{% extends 'hotel/base.html' %}
+{% load static %}
+
+{% block content %}
+<h2 class="section-title">Our Rooms</h2>
+
+<div class="grid-2">
+    <div class="card large">
+        <img src="{% static 'hotel/images/room1.jpg' %}" alt="Executive Suite">
+        <h3>Executive Suite</h3>
+        <p>Spacious living area with panoramic views and luxury furnishings. Includes king-size bed, private balcony, and smart home controls.</p>
+    </div>
+
+    <div class="card large">
+        <img src="{% static 'hotel/images/room2.jpg' %}" alt="Deluxe Room">
+        <h3>Deluxe Room</h3>
+        <p>Minimalist elegance with maximum comfort. Includes queen-size bed, spacious workspace, and luxurious bathroom.</p>
+    </div>
+</div>
+{% endblock %}

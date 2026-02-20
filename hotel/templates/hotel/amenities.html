@@ -1,0 +1,24 @@
+{% extends 'hotel/base.html' %}
+{% load static %}
+
+{% block content %}
+<h2 class="section-title">Amenities</h2>
+
+<div class="grid-3">
+    <div class="card">
+        <img src="{% static 'hotel/images/spa.jpg' %}" alt="Spa">
+        <h3>Spa & Wellness</h3>
+        <p>Rejuvenate your body with massages, steam rooms, and meditation zones.</p>
+    </div>
+    <div class="card">
+        <img src="{% static 'hotel/images/pool.jpg' %}" alt="Infinity Pool">
+        <h3>Infinity Pool</h3>
+        <p>Relax and enjoy panoramic views while swimming in our rooftop infinity pool.</p>
+    </div>
+    <div class="card">
+        <img src="{% static 'hotel/images/resturant.jpg' %}" alt="Restaurant">
+        <h3>Fine Dining</h3>
+        <p>Multi-cuisine restaurant with locally sourced ingredients and seasonal menus.</p>
+    </div>
+</div>
+{% endblock %}

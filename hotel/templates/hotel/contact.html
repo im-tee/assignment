@@ -1,0 +1,42 @@
+{% extends 'hotel/base.html' %}
+
+{% block content %}
+<h2 class="section-title">Book a Stay / Contact Us</h2>
+
+<div class="contact-grid">
+    <div class="card contact-card">
+        <h3>Contact Information</h3>
+        <p>Email: info@hyattplace.com</p>
+        <p>Phone: +254 714 733 186</p>
+        <p>Location: Nairobi, Westlands</p>
+        <p>Follow us on:</p>
+        <ul>
+            <li>Instagram: @HyattPlace</li>
+            <li>Facebook: /HyattPlace</li>
+            <li>Twitter: @HyattPlace</li>
+        </ul>
+    </div>
+
+    <div class="card booking-card">
+        <h3>Book Your Stay</h3>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="checkin">Check-In Date</label>
+            <input type="date" id="checkin">
+
+            <label for="checkout">Check-Out Date</label>
+            <input type="date" id="checkout">
+
+            <label for="guests">Guests</label>
+            <input type="number" id="guests" min="1" max="10">
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
